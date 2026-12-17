@@ -1,0 +1,104 @@
+run 0 small  exact      total   15.29s (solve 1.12s) feasible=True fill=0.6199
+run 0 small  bestseller total   14.17s (solve 0.00s) feasible=False fill=0.6133
+run 0 small  sa         total   14.58s (solve 0.41s) feasible=True fill=0.6199
+run 0 small  sqa        total   16.44s (solve 2.23s) feasible=True fill=0.6199
+run 0 small  qaoa_p1    total   42.44s (solve 28.27s) feasible=True fill=0.6199
+run 0 medium exact      total   17.16s (solve 0.98s) feasible=True fill=0.4919
+run 0 medium bestseller total   16.19s (solve 0.00s) feasible=False fill=0.5069
+run 0 medium sa         total   17.79s (solve 1.60s) feasible=True fill=0.4728
+run 0 medium sqa        total   24.74s (solve 8.54s) feasible=True fill=0.4900
+run 0 large  exact      total  354.57s (solve 337.32s) feasible=True fill=0.3433
+run 0 large  bestseller total   17.28s (solve 0.00s) feasible=False fill=0.3560
+run 0 large  sa         total   32.90s (solve 15.62s) feasible=True fill=0.2725
+run 0 large  sqa        total  114.88s (solve 97.59s) feasible=True fill=0.2735
+run 1 small  exact      total   13.05s (solve 1.00s) feasible=True fill=0.6199
+run 1 small  bestseller total   12.05s (solve 0.00s) feasible=False fill=0.6133
+run 1 small  sa         total   12.46s (solve 0.41s) feasible=True fill=0.6199
+run 1 small  sqa        total   13.97s (solve 1.90s) feasible=True fill=0.6199
+run 1 small  qaoa_p1    total   36.09s (solve 24.04s) feasible=True fill=0.6199
+run 1 medium exact      total   13.54s (solve 0.21s) feasible=True fill=0.4919
+run 1 medium bestseller total   13.32s (solve 0.00s) feasible=False fill=0.5069
+run 1 medium sa         total   14.79s (solve 1.47s) feasible=True fill=0.4728
+run 1 medium sqa        total   20.92s (solve 7.59s) feasible=True fill=0.4900
+run 1 large  exact      total  356.27s (solve 340.81s) feasible=True fill=0.3433
+run 1 large  bestseller total   15.45s (solve 0.00s) feasible=False fill=0.3560
+run 1 large  sa         total   31.05s (solve 15.56s) feasible=True fill=0.2725
+run 1 large  sqa        total   87.37s (solve 71.87s) feasible=True fill=0.2735
+run 2 small  exact      total   12.08s (solve 0.88s) feasible=True fill=0.6199
+run 2 small  bestseller total   11.19s (solve 0.00s) feasible=False fill=0.6133
+run 2 small  sa         total   11.59s (solve 0.40s) feasible=True fill=0.6199
+run 2 small  sqa        total   13.14s (solve 1.94s) feasible=True fill=0.6199
+run 2 small  qaoa_p1    total   35.55s (solve 24.35s) feasible=True fill=0.6199
+run 2 medium exact      total   13.03s (solve 0.17s) feasible=True fill=0.4919
+run 2 medium bestseller total   12.85s (solve 0.00s) feasible=False fill=0.5069
+run 2 medium sa         total   14.31s (solve 1.45s) feasible=True fill=0.4728
+run 2 medium sqa        total   20.50s (solve 7.64s) feasible=True fill=0.4900
+run 2 large  exact      total  365.70s (solve 350.50s) feasible=True fill=0.3433
+run 2 large  bestseller total   15.18s (solve 0.00s) feasible=False fill=0.3560
+run 2 large  sa         total   31.02s (solve 15.79s) feasible=True fill=0.2725
+run 2 large  sqa        total   89.62s (solve 74.39s) feasible=True fill=0.2735
+  tier     solver  t_load_s  t_estimate_s  t_qubo_s  t_solve_s  t_decode_eval_s  t_total_mean_s  t_total_sd_s
+ large bestseller  3.766622     11.925235  0.000000   0.000395         0.275488       15.967740      1.141593
+ large      exact  3.766622     11.925235  0.000000 342.877998         0.276649      358.846504      5.992668
+ large         sa  3.766622     11.925235  0.009176  15.656801         0.296686       31.654520      1.077260
+ large        sqa  3.766622     11.925235  0.009176  81.281342         0.304137       97.286512     15.273854
+medium bestseller  3.766622     10.205270  0.000000   0.000042         0.148939       14.120873      1.804098
+medium      exact  3.766622     10.205270  0.000000   0.455190         0.149909       14.576991      2.253624
+medium         sa  3.766622     10.205270  0.000512   1.505393         0.150123       15.627920      1.886871
+medium        sqa  3.766622     10.205270  0.000512   7.923277         0.159101       22.054783      2.336189
+ small bestseller  3.766622      8.565548  0.000000   0.000109         0.137640       12.469919      1.529740
+ small      exact  3.766622      8.565548  0.000000   1.000508         0.138408       13.471086      1.644915
+ small    qaoa_p1  3.766622      8.565548  0.000188  25.551977         0.143224       38.027559      3.831659
+ small         sa  3.766622      8.565548  0.000188   0.405157         0.141240       12.878754      1.539806
+ small        sqa  3.766622      8.565548  0.000188   2.022809         0.162660       14.517827      1.715348
+{'n_products': 3, 'qubits': 6, 'statevector_s': 0.0010168330009037163, 'eval_10k_shots_s': 0.023001499999736552, 'statevector_bytes': 1024, 'two_qubit_gates': 9, 'depth': 10}
+{'n_products': 4, 'qubits': 8, 'statevector_s': 0.001569459000165807, 'eval_10k_shots_s': 0.025071084000956034, 'statevector_bytes': 4096, 'two_qubit_gates': 16, 'depth': 13}
+{'n_products': 5, 'qubits': 10, 'statevector_s': 0.002097624999805703, 'eval_10k_shots_s': 0.027050708000388113, 'statevector_bytes': 16384, 'two_qubit_gates': 25, 'depth': 16}
+{'n_products': 6, 'qubits': 12, 'statevector_s': 0.004351458001110586, 'eval_10k_shots_s': 0.04903754199949617, 'statevector_bytes': 65536, 'two_qubit_gates': 36, 'depth': 19}
+{'n_products': 7, 'qubits': 14, 'statevector_s': 0.011413500000344357, 'eval_10k_shots_s': 0.11348466700110293, 'statevector_bytes': 262144, 'two_qubit_gates': 49, 'depth': 22}
+{'n_products': 8, 'qubits': 16, 'statevector_s': 0.04235095900003216, 'eval_10k_shots_s': 0.42668937500093307, 'statevector_bytes': 1048576, 'two_qubit_gates': 64, 'depth': 25}
+{'n_products': 9, 'qubits': 18, 'statevector_s': 0.19290083300074912, 'eval_10k_shots_s': 2.986030333000599, 'statevector_bytes': 4194304, 'two_qubit_gates': 81, 'depth': 28}
+{'n_products': 10, 'qubits': 20, 'statevector_s': 1.1538921249994019, 'eval_10k_shots_s': 18.027541542000108, 'statevector_bytes': 16777216, 'two_qubit_gates': 100, 'depth': 31}
+{'n_products': 11, 'qubits': 22, 'statevector_s': 5.568392082999708, 'eval_10k_shots_s': 86.15071016699949, 'statevector_bytes': 67108864, 'two_qubit_gates': 121, 'depth': 34}
+n= 10 exact      1.91s F=1.0884 optimal gap=0.0
+n= 10 sa    seed 0     0.23s F=1.0309 feas=0.18 gap=5.28%
+n= 10 sa    seed 1     0.22s F=1.0432 feas=0.19 gap=4.15%
+n= 10 sa    seed 2     0.22s F=1.0462 feas=0.17 gap=3.88%
+n= 10 sqa   seed 0     1.33s F=nan feas=0.00 gap=nan%
+n= 10 sqa   seed 1     1.28s F=nan feas=0.00 gap=nan%
+n= 10 sqa   seed 2     1.29s F=1.0684 feas=0.01 gap=1.83%
+n= 20 exact      0.44s F=2.2036 optimal gap=0.0
+n= 20 sa    seed 0     0.48s F=1.9285 feas=0.80 gap=12.48%
+n= 20 sa    seed 1     0.48s F=1.9010 feas=0.80 gap=13.73%
+n= 20 sa    seed 2     0.48s F=1.9432 feas=0.76 gap=11.82%
+n= 20 sqa   seed 0     2.33s F=2.1176 feas=1.00 gap=3.90%
+n= 20 sqa   seed 1     2.94s F=2.1351 feas=1.00 gap=3.11%
+n= 20 sqa   seed 2     2.52s F=2.1319 feas=1.00 gap=3.25%
+n= 30 exact     10.95s F=3.3856 optimal gap=0.0
+n= 30 sa    seed 0     0.76s F=2.8182 feas=0.91 gap=16.76%
+n= 30 sa    seed 1     0.76s F=2.8873 feas=0.84 gap=14.72%
+n= 30 sa    seed 2     0.76s F=2.8543 feas=0.81 gap=15.69%
+n= 30 sqa   seed 0     3.97s F=3.2003 feas=1.00 gap=5.47%
+n= 30 sqa   seed 1     3.84s F=3.1947 feas=1.00 gap=5.64%
+n= 30 sqa   seed 2     3.97s F=3.2058 feas=1.00 gap=5.31%
+n= 50 exact    300.24s F=5.5943 time_limit_feasible gap=1.5563190677976628
+n= 50 sa    seed 0     1.83s F=4.1006 feas=0.93 gap=26.70%
+n= 50 sa    seed 1     1.58s F=4.2239 feas=0.88 gap=24.50%
+n= 50 sa    seed 2     1.58s F=4.1658 feas=0.88 gap=25.54%
+n= 50 sqa   seed 0     7.33s F=4.8996 feas=1.00 gap=12.42%
+n= 50 sqa   seed 1     7.27s F=4.8997 feas=1.00 gap=12.42%
+n= 50 sqa   seed 2     7.35s F=5.0191 feas=1.00 gap=10.28%
+n= 75 exact    301.28s F=8.3918 time_limit_feasible gap=0.795782430811681
+n= 75 sa    seed 0     3.23s F=5.7162 feas=0.89 gap=31.88%
+n= 75 sa    seed 1     2.88s F=5.9951 feas=0.94 gap=28.56%
+n= 75 sa    seed 2     3.10s F=5.8703 feas=0.86 gap=30.05%
+n= 75 sqa   seed 0    12.95s F=6.9807 feas=1.00 gap=16.82%
+n= 75 sqa   seed 1    15.51s F=6.8003 feas=1.00 gap=18.96%
+n= 75 sqa   seed 2    19.05s F=6.8895 feas=1.00 gap=17.90%
+n=100 exact    301.39s F=11.2733 time_limit_feasible gap=0.14236354712585256
+n=100 sa    seed 0     6.50s F=7.2481 feas=0.90 gap=35.71%
+n=100 sa    seed 1     4.93s F=6.8545 feas=0.91 gap=39.20%
+n=100 sa    seed 2     4.67s F=7.2754 feas=0.90 gap=35.46%
+n=100 sqa   seed 0    30.20s F=8.7026 feas=1.00 gap=22.80%
+n=100 sqa   seed 1    27.98s F=8.6288 feas=1.00 gap=23.46%
+n=100 sqa   seed 2    26.54s F=8.7475 feas=1.00 gap=22.41%

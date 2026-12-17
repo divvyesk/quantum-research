@@ -1,0 +1,32 @@
+{
+  "small": {
+    "lambda": 1.0,
+    "P_multiplier": 0.2,
+    "P1": 0.167618,
+    "P2": 0.167618,
+    "base": 0.8380898154,
+    "feasible_share": 0.995,
+    "met_target": true,
+    "rule": "smallest P with >= 95% feasible SA samples"
+  },
+  "medium": {
+    "lambda": 1.0,
+    "P_multiplier": 0.5,
+    "P1": 0.565205,
+    "P2": 0.565205,
+    "base": 1.1304102969,
+    "feasible_share": 0.95,
+    "met_target": true,
+    "rule": "smallest P with >= 95% feasible SA samples"
+  },
+  "large": {
+    "lambda": 1.0,
+    "P_multiplier": 0.1,
+    "P1": 0.545988,
+    "P2": 0.545988,
+    "base": 5.4598825503,
+    "feasible_share": 0.925,
+    "met_target": false,
+    "rule": "no P reached 95% (max 0.940); smallest P within 2 points of the best share"
+  }
+}

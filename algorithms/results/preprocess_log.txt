@@ -1,0 +1,79 @@
+Loaded raw data in 3.2 s: 162633 users with >= 5 prior orders, 3064556 prior orders, 30992966 prior items
+
+=== small: 2 stores, 8 candidates, C_s = 5 (exact) ===
+Staples (always stocked, removed): Banana, Bag of Organic Bananas, Organic Strawberries
+store    users  prior orders  test orders
+    0    75864       1512147        21711
+    1    86769       1552409        11044
+test orders kept: 32755 of 103470 (dropped orders with no candidate product)
+10 largest c[s,k,l]:
+  store 0: 0.0184  Organic Baby Spinach  +  Organic Hass Avocado
+  store 0: 0.0168  Organic Baby Spinach  +  Organic Avocado
+  store 0: 0.0139  Large Lemon  +  Limes
+  store 0: 0.0132  Organic Avocado  +  Large Lemon
+  store 0: 0.0130  Organic Hass Avocado  +  Organic Raspberries
+  store 0: 0.0127  Organic Baby Spinach  +  Large Lemon
+  store 0: 0.0120  Organic Avocado  +  Limes
+  store 0: 0.0118  Organic Baby Spinach  +  Limes
+  store 0: 0.0106  Organic Hass Avocado  +  Limes
+  store 0: 0.0095  Organic Baby Spinach  +  Organic Raspberries
+
+=== medium: 3 stores, 10 candidates, C_s = 5 (max) ===
+Staples (always stocked, removed): Banana, Bag of Organic Bananas, Organic Strawberries
+store    users  prior orders  test orders
+    0    25742        441844         1509
+    1    57553       1138200        18205
+    2    79338       1484512        15530
+test orders kept: 35244 of 103470 (dropped orders with no candidate product)
+10 largest c[s,k,l]:
+  store 1: 0.0197  Organic Baby Spinach  +  Organic Hass Avocado
+  store 1: 0.0185  Organic Baby Spinach  +  Organic Avocado
+  store 1: 0.0155  Large Lemon  +  Limes
+  store 1: 0.0149  Organic Avocado  +  Large Lemon
+  store 1: 0.0142  Organic Baby Spinach  +  Large Lemon
+  store 1: 0.0135  Organic Avocado  +  Limes
+  store 1: 0.0134  Organic Baby Spinach  +  Limes
+  store 1: 0.0132  Organic Yellow Onion  +  Organic Garlic
+  store 1: 0.0132  Organic Hass Avocado  +  Organic Raspberries
+  store 1: 0.0131  Organic Baby Spinach  +  Organic Garlic
+
+=== large: 5 stores, 50 candidates, C_s = 20 (max) ===
+Staples (always stocked, removed): Banana, Bag of Organic Bananas, Organic Strawberries
+store    users  prior orders  test orders
+    0    50778        875160        12900
+    1    65951       1344747        30312
+    2     8736        147573         1530
+    3     8380        150456         1577
+    4    28788        546620        13608
+test orders kept: 59927 of 103470 (dropped orders with no candidate product)
+10 largest c[s,k,l]:
+  store 4: 0.0205  Organic Baby Spinach  +  Organic Hass Avocado
+  store 4: 0.0202  Organic Baby Spinach  +  Organic Avocado
+  store 4: 0.0174  Large Lemon  +  Limes
+  store 4: 0.0168  Organic Avocado  +  Large Lemon
+  store 4: 0.0162  Organic Baby Spinach  +  Large Lemon
+  store 4: 0.0156  Organic Baby Spinach  +  Limes
+  store 1: 0.0153  Organic Baby Spinach  +  Organic Hass Avocado
+  store 4: 0.0151  Organic Avocado  +  Limes
+  store 4: 0.0146  Organic Baby Spinach  +  Organic Zucchini
+  store 4: 0.0145  Organic Baby Spinach  +  Organic Garlic
+
+Timings (s): {'load_s': 3.2, 'small_s': 3.24, 'medium_s': 6.14, 'large_s': 6.41, 'total_s': 25.59}
+       38.32 real        41.66 user         9.54 sys
+          1572716544  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              723587  page reclaims
+                2307  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                2515  voluntary context switches
+              456177  involuntary context switches
+        270044571059  instructions retired
+         84617589487  cycles elapsed
+          3153944384  peak memory footprint

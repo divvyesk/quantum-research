@@ -1,0 +1,66 @@
+factor,tier,comparison,metric,test,statistic,p_value,mean_a,mean_b,better,p_holm,significant
+accuracy,small,SQA vs SA,optimality_gap_pct,Mann-Whitney U,,1.0,1.5037338626125616e-14,1.5037338626125616e-14,tie,1.0,False
+accuracy,small,SQA vs SA,feasible_share,Mann-Whitney U,100.0,6.158218645749835e-05,1.0,0.9926,SQA,0.0034486024416199076,True
+accuracy,small,SQA vs SA,p_opt,Mann-Whitney U,100.0,0.00018063472080753515,0.7059,0.0505,SQA,0.009340370259516822,True
+computation time,small,SQA vs SA,runtime_s,Mann-Whitney U,100.0,0.00018267179110955002,2.9526909126001555,0.399261362499783,SA,0.009340370259516822,True
+efficiency,small,SQA vs SA,fill_rate,Mann-Whitney U,,1.0,0.6199053579606167,0.6199053579606167,tie,1.0,False
+accuracy,medium,SQA vs SA,optimality_gap_pct,Mann-Whitney U,0.0,0.00017962250499070813,0.46738653637649896,2.9009102174579064,SQA,0.009340370259516822,True
+accuracy,medium,SQA vs SA,feasible_share,Mann-Whitney U,100.0,6.340287417294023e-05,1.0,0.9313,SQA,0.0034871580795117125,True
+accuracy,medium,SQA vs SA,p_opt,Mann-Whitney U,60.0,0.16748875557485465,0.0002,0.0,SQA,1.0,False
+computation time,medium,SQA vs SA,runtime_s,Mann-Whitney U,100.0,0.00018267179110955002,8.932748329099923,1.479123262400026,SA,0.009340370259516822,True
+efficiency,medium,SQA vs SA,fill_rate,Mann-Whitney U,90.0,0.0027962419113841826,0.4906537282941777,0.4675462490069231,SQA,0.0847075509186197,False
+accuracy,large,SQA vs SA,optimality_gap_pct,Mann-Whitney U,0.0,0.00018267179110955002,10.44775636507417,22.208405977939766,SQA,0.009340370259516822,True
+accuracy,large,SQA vs SA,feasible_share,Mann-Whitney U,100.0,6.386444750436982e-05,1.0,0.9068000000000002,SQA,0.0034871580795117125,True
+accuracy,large,SQA vs SA,p_opt,Mann-Whitney U,,1.0,0.0,0.0,tie,1.0,False
+computation time,large,SQA vs SA,runtime_s,Mann-Whitney U,100.0,0.00018267179110955002,83.78567570830019,15.59130487919956,SA,0.009340370259516822,True
+efficiency,large,SQA vs SA,fill_rate,Mann-Whitney U,100.0,0.00018267179110955002,0.2883074407195421,0.2515360355098703,SQA,0.009340370259516822,True
+accuracy,small,qaoa_cvar_p3 vs uniform random,p_opt,Wilcoxon signed-rank (one-sample),0.0,0.0625,7.7955131523371e-05,1.52587890625e-05,QAOA,1.0,False
+accuracy,small,qaoa_cvar_p3 vs uniform random,optimality_gap_pct,Mann-Whitney U,3.5,0.06607531108982745,0.5523136204859453,2.3944641618552858,QAOA,1.0,False
+accuracy,small,qaoa_cvar_p3 vs sa,p_opt,Mann-Whitney U,0.0,0.0026471109662068656,7.7955131523371e-05,0.0505,sa,0.0847075509186197,False
+computation time,small,qaoa_cvar_p3 vs sa,runtime_s,Mann-Whitney U,50.0,0.000666000666000666,33.84494778340013,0.399261362499783,sa,0.029304029304029304,True
+accuracy,small,qaoa_cvar_p3 vs sqa,p_opt,Mann-Whitney U,0.0,0.000666000666000666,7.7955131523371e-05,0.7059,sqa,0.029304029304029304,True
+computation time,small,qaoa_cvar_p3 vs sqa,runtime_s,Mann-Whitney U,50.0,0.000666000666000666,33.84494778340013,2.9526909126001555,sqa,0.029304029304029304,True
+accuracy,small,qaoa_p1 vs uniform random,p_opt,Wilcoxon signed-rank (one-sample),0.0,0.0625,0.00012461806465790845,1.52587890625e-05,QAOA,1.0,False
+accuracy,small,qaoa_p1 vs uniform random,optimality_gap_pct,Mann-Whitney U,3.0,0.04417134490844261,0.25956227283606836,2.3944641618552858,QAOA,1.0,False
+accuracy,small,qaoa_p1 vs sa,p_opt,Mann-Whitney U,0.0,0.0026471109662068656,0.00012461806465790845,0.0505,sa,0.0847075509186197,False
+computation time,small,qaoa_p1 vs sa,runtime_s,Mann-Whitney U,50.0,0.000666000666000666,19.315037066799412,0.399261362499783,sa,0.029304029304029304,True
+accuracy,small,qaoa_p1 vs sqa,p_opt,Mann-Whitney U,0.0,0.000666000666000666,0.00012461806465790845,0.7059,sqa,0.029304029304029304,True
+computation time,small,qaoa_p1 vs sqa,runtime_s,Mann-Whitney U,50.0,0.000666000666000666,19.315037066799412,2.9526909126001555,sqa,0.029304029304029304,True
+accuracy,small,qaoa_p2 vs uniform random,p_opt,Wilcoxon signed-rank (one-sample),1.0,0.125,9.27477362909762e-05,1.52587890625e-05,QAOA,1.0,False
+accuracy,small,qaoa_p2 vs uniform random,optimality_gap_pct,Mann-Whitney U,4.0,0.08968602177036455,0.9066095791458046,2.3944641618552858,QAOA,1.0,False
+accuracy,small,qaoa_p2 vs sa,p_opt,Mann-Whitney U,0.0,0.0026471109662068656,9.27477362909762e-05,0.0505,sa,0.0847075509186197,False
+computation time,small,qaoa_p2 vs sa,runtime_s,Mann-Whitney U,50.0,0.000666000666000666,24.751825649999954,0.399261362499783,sa,0.029304029304029304,True
+accuracy,small,qaoa_p2 vs sqa,p_opt,Mann-Whitney U,0.0,0.000666000666000666,9.27477362909762e-05,0.7059,sqa,0.029304029304029304,True
+computation time,small,qaoa_p2 vs sqa,runtime_s,Mann-Whitney U,50.0,0.000666000666000666,24.751825649999954,2.9526909126001555,sqa,0.029304029304029304,True
+accuracy,small,qaoa_p3 vs uniform random,p_opt,Wilcoxon signed-rank (one-sample),1.0,0.125,9.85355966768725e-05,1.52587890625e-05,QAOA,1.0,False
+accuracy,small,qaoa_p3 vs uniform random,optimality_gap_pct,Mann-Whitney U,7.0,0.2888443663464849,1.3303722510151634,2.3944641618552858,QAOA,1.0,False
+accuracy,small,qaoa_p3 vs sa,p_opt,Mann-Whitney U,0.0,0.0026471109662068656,9.85355966768725e-05,0.0505,sa,0.0847075509186197,False
+computation time,small,qaoa_p3 vs sa,runtime_s,Mann-Whitney U,50.0,0.000666000666000666,40.59243562480115,0.399261362499783,sa,0.029304029304029304,True
+accuracy,small,qaoa_p3 vs sqa,p_opt,Mann-Whitney U,0.0,0.000666000666000666,9.85355966768725e-05,0.7059,sqa,0.029304029304029304,True
+computation time,small,qaoa_p3 vs sqa,runtime_s,Mann-Whitney U,50.0,0.000666000666000666,40.59243562480115,2.9526909126001555,sqa,0.029304029304029304,True
+efficiency,small,exact (seed 0) vs bestseller (seed 0),fill_rate,"McNemar exact (only-exact 0, only-bestseller 0)",0.0,1.0,0.6199053579606167,0.6199053579606167,tie,1.0,False
+efficiency,small,exact (seed 0) vs exact_lambda0 (seed 0),fill_rate,"McNemar exact (only-exact 0, only-exact_lambda0 0)",0.0,1.0,0.6199053579606167,0.6199053579606167,tie,1.0,False
+efficiency,small,sqa (seed 0) vs sa (seed 0),fill_rate,"McNemar exact (only-sqa 0, only-sa 0)",0.0,1.0,0.6199053579606167,0.6199053579606167,tie,1.0,False
+efficiency,small,sqa (seed 0) vs exact (seed 0),fill_rate,"McNemar exact (only-sqa 0, only-exact 0)",0.0,1.0,0.6199053579606167,0.6199053579606167,tie,1.0,False
+efficiency,small,sa (seed 0) vs exact (seed 0),fill_rate,"McNemar exact (only-sa 0, only-exact 0)",0.0,1.0,0.6199053579606167,0.6199053579606167,tie,1.0,False
+efficiency,small,qaoa_p3 (seed 0) vs exact (seed 0),fill_rate,"McNemar exact (only-qaoa_p3 0, only-exact 0)",0.0,1.0,0.6199053579606167,0.6199053579606167,tie,1.0,False
+efficiency,small,qaoa_p3 (seed 0) vs sqa (seed 0),fill_rate,"McNemar exact (only-qaoa_p3 0, only-sqa 0)",0.0,1.0,0.6199053579606167,0.6199053579606167,tie,1.0,False
+efficiency,medium,exact (seed 0) vs bestseller (seed 0),fill_rate,"McNemar exact (only-exact 1825, only-bestseller 2353)",1825.0,3.244391006873551e-16,0.49191351719441606,0.5068947906026557,bestseller,1.8817467839866595e-14,True
+efficiency,medium,exact (seed 0) vs exact_lambda0 (seed 0),fill_rate,"McNemar exact (only-exact 1730, only-exact_lambda0 1981)",1730.0,4.037186125040398e-05,0.49191351719441606,0.49903529678810576,exact_lambda0,0.0023011960912730266,True
+efficiency,medium,sqa (seed 1) vs sa (seed 1),fill_rate,"McNemar exact (only-sqa 1994, only-sa 1319)",1319.0,7.020742924737781e-32,0.49191351719441606,0.47276132107592783,sqa,4.2124457548426684e-30,True
+efficiency,medium,sqa (seed 1) vs exact (seed 0),fill_rate,"McNemar exact (only-sqa 0, only-exact 0)",0.0,1.0,0.49191351719441606,0.49191351719441606,tie,1.0,False
+efficiency,medium,sa (seed 1) vs exact (seed 0),fill_rate,"McNemar exact (only-sa 1319, only-exact 1994)",1319.0,7.020742924737781e-32,0.47276132107592783,0.49191351719441606,exact,4.2124457548426684e-30,True
+efficiency,large,exact (seed 0) vs bestseller (seed 0),fill_rate,"McNemar exact (only-exact 2528, only-bestseller 3629)",2528.0,7.053285828098148e-45,0.3379278121714753,0.35630016520099456,bestseller,4.373037213420851e-43,True
+efficiency,large,exact (seed 0) vs exact_lambda0 (seed 0),fill_rate,"McNemar exact (only-exact 1644, only-exact_lambda0 2437)",1644.0,1.647482551651663e-35,0.3379278121714753,0.35116057870408995,exact_lambda0,1.0049643565075144e-33,True
+efficiency,large,sqa (seed 5) vs sa (seed 0),fill_rate,"McNemar exact (only-sqa 9513, only-sa 6983)",6983.0,1.2054251423031382e-86,0.299063861030921,0.256845829092062,sqa,7.594178396509771e-85,True
+efficiency,large,sqa (seed 5) vs exact (seed 0),fill_rate,"McNemar exact (only-sqa 4239, only-exact 6568)",4239.0,6.250538394790604e-112,0.299063861030921,0.3379278121714753,exact,4.000344572665987e-110,True
+efficiency,large,sa (seed 0) vs exact (seed 0),fill_rate,"McNemar exact (only-sa 5424, only-exact 10283)",5424.0,0.0,0.256845829092062,0.3379278121714753,exact,0.0,True
+velocity,small,sqa vs sa,t_total_s,Welch t-test,1.2316053338645163,0.28627400396357283,14.517826735665949,12.878754305665401,sa,1.0,False
+velocity,small,sqa vs exact,t_total_s,Welch t-test,0.7628621424181209,0.48812365283207615,14.517826735665949,13.471085958332575,exact,1.0,False
+velocity,small,sa vs exact,t_total_s,Welch t-test,-0.4553368009812652,0.6725850349537943,12.878754305665401,13.471085958332575,sa,1.0,False
+velocity,medium,sqa vs sa,t_total_s,Welch t-test,3.7068331985178653,0.022357410737911285,22.054783263332865,15.62792047133189,sa,0.5589352684477822,False
+velocity,medium,sqa vs exact,t_total_s,Welch t-test,3.990099730403624,0.01630489648320917,22.054783263332865,14.57699105533296,exact,0.44023220504664756,False
+velocity,medium,sa vs exact,t_total_s,Welch t-test,0.6192981999525248,0.5702259522603605,15.62792047133189,14.57699105533296,exact,1.0,False
+velocity,large,sqa vs sa,t_total_s,Welch t-test,7.424206913538003,0.017185954308117556,97.28651205499894,31.654520125332056,sa,0.44683481201105646,False
+velocity,large,sqa vs exact,t_total_s,Welch t-test,-27.61164285385753,0.0002773880864110994,97.28651205499894,358.8465039303331,sqa,0.012482463888499473,True
+velocity,large,sa vs exact,t_total_s,Welch t-test,-93.07585071162893,7.011306086502415e-05,31.654520125332056,358.8465039303331,sa,0.0037159922258462796,True

@@ -1,0 +1,2 @@
+  warnings.warn(
+[exact] large: F=5.5943 status=time_limit_feasible gap=-2.0 time=601.24s fill=0.3379

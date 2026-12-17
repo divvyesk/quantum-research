@@ -1,0 +1,55 @@
+{
+  "scale": "raw",
+  "scale_factor": 1.0,
+  "objective": "cvar",
+  "cvar_alpha": 0.1,
+  "init": "random",
+  "p": 3,
+  "params_beta_then_gamma": [
+    2.45416,
+    2.03042,
+    1.45477,
+    2.75544,
+    -0.4718,
+    1.92465
+  ],
+  "P_opt": 0.00037711476168646917,
+  "P_feasible": 0.1727844262826253,
+  "optimum_index": 54063,
+  "F_opt": 0.7383108488999999,
+  "best_per_p": {
+    "1": {
+      "config": "raw/cvar/random/p=1",
+      "params_beta_then_gamma": [
+        2.86896,
+        1.8141
+      ],
+      "P_opt": 0.0001508255243706152,
+      "P_feasible": 0.07527945420502849
+    },
+    "2": {
+      "config": "raw/cvar/random/p=2",
+      "params_beta_then_gamma": [
+        0.73158,
+        2.13653,
+        2.25469,
+        -0.27945
+      ],
+      "P_opt": 0.00029480084645500343,
+      "P_feasible": 0.13837510183685583
+    },
+    "3": {
+      "config": "raw/cvar/random/p=3",
+      "params_beta_then_gamma": [
+        2.45416,
+        2.03042,
+        1.45477,
+        2.75544,
+        -0.4718,
+        1.92465
+      ],
+      "P_opt": 0.00037711476168646917,
+      "P_feasible": 0.1727844262826253
+    }
+  }
+}

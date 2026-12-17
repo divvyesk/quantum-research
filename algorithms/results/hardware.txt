@@ -1,0 +1,7 @@
+CPU: Apple M1 (8 cores)
+RAM: 8 GB
+OS: macOS 26.6.2 (build 25G83)
+Python: 3.11.15 (venv at .venv)
+Recorded: 2026-12-14
+Timing note (2026-12-17): all run times in results.csv, velocity.csv and scaling*.csv were measured with
+one solver process running at a time (SA, SQA and QAOA re-timed alone; see errors.md). CBC and OpenJij run single-threaded.

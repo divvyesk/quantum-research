@@ -1,0 +1,4 @@
+tier,stores,candidates,capacity,capacity_mode,decision_vars,test_orders,build_time_s
+small,2,8,5,exact,16,32755,3.24
+medium,3,10,5,max,30,35244,6.14
+large,5,50,20,max,250,59927,6.41

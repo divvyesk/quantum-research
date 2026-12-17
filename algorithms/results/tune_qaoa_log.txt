@@ -1,0 +1,28 @@
+small tier: 16 qubits, P = 0.1676, optimum F = 0.7383, 560 feasible of 65536, max |Q coef| = 1.7969
+raw/mean/random/p=1              P(opt)=0.0001  P(feas)=0.068  best-of-1024 gap=2.48%  evals=969  6.5s
+raw/mean/random/p=2              P(opt)=0.0002  P(feas)=0.078  best-of-1024 gap=2.32%  evals=1500  18.3s
+raw/mean/random/p=3              P(opt)=0.0001  P(feas)=0.065  best-of-1024 gap=2.31%  evals=1500  27.5s
+raw/mean/ramp/p=1                P(opt)=0.0001  P(feas)=0.068  best-of-1024 gap=2.51%  evals=117  0.8s
+raw/mean/ramp/p=2                P(opt)=0.0002  P(feas)=0.089  best-of-1024 gap=2.06%  evals=300  3.7s
+raw/mean/ramp/p=3                P(opt)=0.0001  P(feas)=0.065  best-of-1024 gap=2.65%  evals=300  5.5s
+raw/cvar/random/p=1              P(opt)=0.0002  P(feas)=0.075  best-of-1024 gap=2.50%  evals=1151  16.7s
+raw/cvar/random/p=2              P(opt)=0.0003  P(feas)=0.138  best-of-1024 gap=1.35%  evals=1500  29.8s
+raw/cvar/random/p=3              P(opt)=0.0004  P(feas)=0.173  best-of-1024 gap=1.40%  evals=1500  38.8s
+raw/cvar/ramp/p=1                P(opt)=0.0002  P(feas)=0.075  best-of-1024 gap=2.43%  evals=246  3.5s
+raw/cvar/ramp/p=2                P(opt)=0.0003  P(feas)=0.130  best-of-1024 gap=1.75%  evals=300  6.0s
+raw/cvar/ramp/p=3                P(opt)=0.0003  P(feas)=0.146  best-of-1024 gap=1.65%  evals=300  8.0s
+normalized/mean/random/p=1       P(opt)=0.0001  P(feas)=0.068  best-of-1024 gap=2.99%  evals=1254  8.6s
+normalized/mean/random/p=2       P(opt)=0.0002  P(feas)=0.075  best-of-1024 gap=2.03%  evals=1500  18.4s
+normalized/mean/random/p=3       P(opt)=0.0002  P(feas)=0.073  best-of-1024 gap=2.24%  evals=1500  26.8s
+normalized/mean/ramp/p=1         P(opt)=0.0001  P(feas)=0.068  best-of-1024 gap=3.15%  evals=283  1.9s
+normalized/mean/ramp/p=2         P(opt)=0.0002  P(feas)=0.085  best-of-1024 gap=2.40%  evals=300  3.6s
+normalized/mean/ramp/p=3         P(opt)=0.0002  P(feas)=0.081  best-of-1024 gap=1.31%  evals=300  5.3s
+normalized/cvar/random/p=1       P(opt)=0.0002  P(feas)=0.075  best-of-1024 gap=2.17%  evals=1500  22.2s
+normalized/cvar/random/p=2       P(opt)=0.0002  P(feas)=0.108  best-of-1024 gap=2.06%  evals=1500  30.0s
+normalized/cvar/random/p=3       P(opt)=0.0003  P(feas)=0.144  best-of-1024 gap=1.78%  evals=1500  37.3s
+normalized/cvar/ramp/p=1         P(opt)=0.0002  P(feas)=0.075  best-of-1024 gap=2.74%  evals=300  4.1s
+normalized/cvar/ramp/p=2         P(opt)=0.0003  P(feas)=0.124  best-of-1024 gap=1.77%  evals=300  5.8s
+normalized/cvar/ramp/p=3         P(opt)=0.0002  P(feas)=0.101  best-of-1024 gap=2.08%  evals=300  7.3s
+
+Best: raw/cvar/random/p=3  P(opt)=0.0004  P(feasible)=0.173
+Saved results/qaoa_tuning.csv, results/qaoa_tuned.json, figures/qaoa_tuning.png

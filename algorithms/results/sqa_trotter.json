@@ -1,0 +1,26 @@
+{
+  "trotter": 16,
+  "summary": [
+    {
+      "trotter": 4,
+      "gap_pct": 0.898481618297246,
+      "p_opt": 0.0661,
+      "feasible_share": 1.0,
+      "runtime_s": 2.4374421020505905
+    },
+    {
+      "trotter": 8,
+      "gap_pct": 0.3910107048053073,
+      "p_opt": 0.184,
+      "feasible_share": 1.0,
+      "runtime_s": 3.662786175099609
+    },
+    {
+      "trotter": 16,
+      "gap_pct": 0.2336932681882487,
+      "p_opt": 0.35305,
+      "feasible_share": 1.0,
+      "runtime_s": 7.646379556250122
+    }
+  ]
+}

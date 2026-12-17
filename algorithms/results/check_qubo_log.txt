@@ -1,0 +1,43 @@
+
+=== small: penalty base = 0.8381; identity test max |QUBO - model| = 3.05e-14
+  m=0.05 brute force over 2^16: min-energy plan F=0.8335, best feasible F=0.7383 (560 feasible plans) -> ok=False
+  m=0.05 P=0.0419  vars=16 (slack 0)  SA feasible share=0.000  best/mean feasible F=nan/nan  (0.09 s)
+  m=0.1  brute force over 2^16: min-energy plan F=0.8335, best feasible F=0.7383 (560 feasible plans) -> ok=False
+  m=0.1  P=0.0838  vars=16 (slack 0)  SA feasible share=0.030  best/mean feasible F=0.7383/0.7244  (0.08 s)
+  m=0.2  brute force over 2^16: min-energy plan F=0.7383, best feasible F=0.7383 (560 feasible plans) -> ok=True
+  m=0.2  P=0.1676  vars=16 (slack 0)  SA feasible share=0.995  best/mean feasible F=0.7383/0.6965  (0.08 s)
+  m=0.5  brute force over 2^16: min-energy plan F=0.7383, best feasible F=0.7383 (560 feasible plans) -> ok=True
+  m=0.5  P=0.4190  vars=16 (slack 0)  SA feasible share=1.000  best/mean feasible F=0.7287/0.6542  (0.08 s)
+  m=1    brute force over 2^16: min-energy plan F=0.7383, best feasible F=0.7383 (560 feasible plans) -> ok=True
+  m=1    P=0.8381  vars=16 (slack 0)  SA feasible share=1.000  best/mean feasible F=0.7287/0.6403  (0.08 s)
+  m=2    brute force over 2^16: min-energy plan F=0.7383, best feasible F=0.7383 (560 feasible plans) -> ok=True
+  m=2    P=1.6762  vars=16 (slack 0)  SA feasible share=1.000  best/mean feasible F=0.7287/0.6273  (0.08 s)
+  m=5    brute force over 2^16: min-energy plan F=0.7383, best feasible F=0.7383 (560 feasible plans) -> ok=True
+  m=5    P=4.1904  vars=16 (slack 0)  SA feasible share=1.000  best/mean feasible F=0.7383/0.6296  (0.08 s)
+  m=10   brute force over 2^16: min-energy plan F=0.7383, best feasible F=0.7383 (560 feasible plans) -> ok=True
+  m=10   P=8.3809  vars=16 (slack 0)  SA feasible share=1.000  best/mean feasible F=0.7275/0.6254  (0.08 s)
+  -> chosen P multiplier 0.2 (feasible share 0.995); smallest P with >= 95% feasible SA samples
+
+=== medium: penalty base = 1.1304; identity test max |QUBO - model| = 8.53e-14
+  m=0.05 P=0.0565  vars=59 (slack 29)  SA feasible share=0.000  best/mean feasible F=nan/nan  (0.28 s)
+  m=0.1  P=0.1130  vars=59 (slack 29)  SA feasible share=0.265  best/mean feasible F=0.8987/0.8430  (0.28 s)
+  m=0.2  P=0.2261  vars=59 (slack 29)  SA feasible share=0.865  best/mean feasible F=0.8909/0.7977  (0.29 s)
+  m=0.5  P=0.5652  vars=59 (slack 29)  SA feasible share=0.950  best/mean feasible F=0.8843/0.7422  (0.29 s)
+  m=1    P=1.1304  vars=59 (slack 29)  SA feasible share=0.965  best/mean feasible F=0.8681/0.7095  (0.30 s)
+  m=2    P=2.2608  vars=59 (slack 29)  SA feasible share=0.965  best/mean feasible F=0.8820/0.7048  (0.30 s)
+  m=5    P=5.6521  vars=59 (slack 29)  SA feasible share=0.935  best/mean feasible F=0.8748/0.6823  (0.30 s)
+  m=10   P=11.3041  vars=59 (slack 29)  SA feasible share=0.955  best/mean feasible F=0.8793/0.6992  (0.30 s)
+  -> chosen P multiplier 0.5 (feasible share 0.950); smallest P with >= 95% feasible SA samples
+
+=== large: penalty base = 5.4599; identity test max |QUBO - model| = 1.55e-11
+  m=0.05 P=0.2730  vars=425 (slack 175)  SA feasible share=0.815  best/mean feasible F=4.5100/4.0661  (3.16 s)
+  m=0.1  P=0.5460  vars=425 (slack 175)  SA feasible share=0.925  best/mean feasible F=4.3996/3.6219  (3.14 s)
+  m=0.2  P=1.0920  vars=425 (slack 175)  SA feasible share=0.895  best/mean feasible F=4.0482/3.3693  (3.15 s)
+  m=0.5  P=2.7299  vars=425 (slack 175)  SA feasible share=0.940  best/mean feasible F=3.7891/3.1945  (3.15 s)
+  m=1    P=5.4599  vars=425 (slack 175)  SA feasible share=0.935  best/mean feasible F=3.8065/3.1232  (3.16 s)
+  m=2    P=10.9198  vars=425 (slack 175)  SA feasible share=0.930  best/mean feasible F=3.6835/3.1445  (3.16 s)
+  m=5    P=27.2994  vars=425 (slack 175)  SA feasible share=0.930  best/mean feasible F=3.6347/3.0902  (3.14 s)
+  m=10   P=54.5988  vars=425 (slack 175)  SA feasible share=0.920  best/mean feasible F=3.8669/3.0834  (3.14 s)
+  -> chosen P multiplier 0.1 (feasible share 0.925); no P reached 95% (max 0.940); smallest P within 2 points of the best share
+
+Saved results/qubo_check.csv, results/penalty_choice.json, figures/penalty_feasibility.png

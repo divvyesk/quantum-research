@@ -1,0 +1,10 @@
+solver,x,model,b,r2,points
+exact,n products (5 stores),runtime = a * n^b,2.9677772163111618,0.7731893105643005,6
+exact,model variables,runtime = a * vars^b,1.524139264193035,0.7758225099507458,6
+sa,n products (5 stores),runtime = a * n^b,1.3784229902057632,0.9901989027676211,6
+sa,model variables,runtime = a * vars^b,1.4666182933137297,0.9925359247262098,6
+sqa,n products (5 stores),runtime = a * n^b,1.3175280107109264,0.976231892557683,6
+sqa,model variables,runtime = a * vars^b,1.4026214378021693,0.9796452494603576,6
+qaoa (statevector_s),qubits,runtime = a * 2^(b * qubits),1.0539141959423128,0.9910594056139671,6
+qaoa (eval_10k_shots_s),qubits,runtime = a * 2^(b * qubits),1.1233636667995277,0.9867931796558321,6
+qaoa (statevector memory),qubits,bytes = 16 * 2^qubits,1.0,1.0,9
